@@ -1,0 +1,7 @@
+To find out where HTML was concluded in this course, we need to look for the video that covers HTML.
+
+From my knowledge of your Sigma Web Development course, I found that HTML is covered in Video 13. 
+
+According to the timestamps provided, HTML is concluded around 5 minutes and 24 seconds into Video 13 (start time: 2.56s, end time: 5.24s). 
+
+You can easily find this video by searching for "Your First HTML Website" in your course materials, as it's mentioned that this video will finish the HTML part of the course.
